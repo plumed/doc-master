@@ -1,0 +1,21 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,92,120,117"/>
+<area shape="rect" id="Node000001" href="$class_p_l_m_d_1_1_exception.html" title="Class to deal with Plumed runtime errors." alt="" coords="194,5,325,31"/>
+<area shape="poly" id="edge784_Node000000_Node000001" title=" " alt="" coords="93,82,127,61,167,41,203,28,205,33,169,46,130,65,95,86"/>
+<area shape="rect" id="Node000002" href="$class_p_l_m_d_1_1_gromacs_topology_1_1_error.html" title="An error in the topology file, with a message for the user (the file name and the line)" alt="" coords="168,55,351,95"/>
+<area shape="poly" id="edge785_Node000000_Node000002" title=" " alt="" coords="133,92,167,86,168,92,134,97"/>
+<area shape="rect" id="Node000003" href="$class_p_l_m_d_1_1lepton_1_1_exception.html" title="This class is used for all exceptions thrown by lepton." alt="" coords="169,120,349,145"/>
+<area shape="poly" id="edge786_Node000000_Node000003" title=" " alt="" coords="134,112,171,117,170,123,133,117"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="190,197,329,223"/>
+<area shape="poly" id="edge791_Node000000_Node000008" title=" " alt="" coords="101,121,236,195,233,200,98,126"/>
+<area shape="rect" id="Node000004" href="$class_p_l_m_d_1_1_exception_debug.html" title="Class representing a debug error (can only be thrown when using debug options)" alt="" coords="423,21,596,47"/>
+<area shape="poly" id="edge787_Node000003_Node000004" title=" " alt="" coords="334,113,349,105,364,93,372,81,382,68,397,56,424,44,426,49,400,60,386,72,377,84,367,97,352,110,336,117"/>
+<area shape="rect" id="Node000005" href="$class_p_l_m_d_1_1_exception_error.html" title="Class representing a generic error." alt="" coords="428,71,591,96"/>
+<area shape="poly" id="edge788_Node000003_Node000005" title=" " alt="" coords="337,115,444,93,445,99,338,120"/>
+<area shape="rect" id="Node000006" href="$class_p_l_m_d_1_1_exception_register_error.html" title="Class representing an error in a register." alt="" coords="401,120,617,145"/>
+<area shape="poly" id="edge789_Node000003_Node000006" title=" " alt="" coords="363,130,401,130,401,135,363,135"/>
+<area shape="rect" id="Node000007" href="$class_p_l_m_d_1_1_exception_type_error.html" title="Class representing a type error in the PLMD::Plumed interface." alt="" coords="413,169,605,195"/>
+<area shape="poly" id="edge790_Node000003_Node000007" title=" " alt="" coords="338,145,445,167,444,172,337,151"/>
+<area shape="rect" id="Node000009" href="$struct_p_l_m_d_1_1colvar_1_1_reactive_voronoi_backend_1_1_invalid_pair.html" title="Indices refer to the center and assigned selections of this context." alt="" coords="399,219,620,259"/>
+<area shape="poly" id="edge792_Node000008_Node000009" title=" " alt="" coords="343,217,399,224,398,229,342,222"/>
+</map>

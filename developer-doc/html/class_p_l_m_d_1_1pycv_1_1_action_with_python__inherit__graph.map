@@ -1,0 +1,11 @@
+<map id="PLMD::pycv::ActionWithPython" name="PLMD::pycv::ActionWithPython">
+<area shape="rect" id="Node000001" title=" " alt="" coords="128,152,349,177"/>
+<area shape="rect" id="Node000004" href="$class_p_l_m_d_1_1pycv_1_1_python_c_v_interface.html" title="TODO: manual &quot;you have to specify ATOMS=something for default atoms&quot; TODO: add interface to pbc TODO:..." alt="" coords="5,225,232,251"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="209,187,140,227,137,223,206,182"/>
+<area shape="rect" id="Node000005" href="$class_p_l_m_d_1_1pycv_1_1_python_function.html" title="Provides the keyword PYFUNCTION" alt="" coords="256,225,461,251"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="271,182,340,223,338,227,269,187"/>
+<area shape="rect" id="Node000002" href="$class_p_l_m_d_1_1_action.html" title="Base class for all the input Actions." alt="" coords="185,79,293,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="241,118,241,152,236,152,236,118"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="153,5,324,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="241,44,241,79,236,79,236,44"/>
+</map>
