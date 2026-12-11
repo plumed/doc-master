@@ -1,0 +1,17 @@
+<map id="PLMD::pycv::PythonCVInterface" name="PLMD::pycv::PythonCVInterface">
+<area shape="rect" id="Node000001" title="TODO: manual &quot;you have to specify ATOMS=something for default atoms&quot; TODO: add interface to pbc TODO:..." alt="" coords="205,299,432,324"/>
+<area shape="rect" id="Node000002" href="$class_p_l_m_d_1_1_colvar.html" title=" " alt="" coords="169,225,279,251"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="252,257,305,296,302,301,249,261"/>
+<area shape="rect" id="Node000003" href="$class_p_l_m_d_1_1_action_atomistic.html" title="Action used to create objects that access the positions of the atoms from the MD code." alt="" coords="5,152,176,177"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="125,181,203,223,201,227,123,186"/>
+<area shape="rect" id="Node000004" href="$class_p_l_m_d_1_1_action.html" title="Base class for all the input Actions." alt="" coords="234,79,342,104"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="244,111,124,154,122,149,243,106"/>
+<area shape="rect" id="Node000006" href="$class_p_l_m_d_1_1_action_with_value.html" title="Used to create a PLMD::Action that has some scalar or vectorial output that may or may not have some ..." alt="" coords="201,152,375,177"/>
+<area shape="poly" id="edge6_Node000006_Node000004" title=" " alt="" coords="291,118,291,152,285,152,285,118"/>
+<area shape="rect" id="Node000007" href="$class_p_l_m_d_1_1pycv_1_1_action_with_python.html" title=" " alt="" coords="303,225,524,251"/>
+<area shape="poly" id="edge8_Node000007_Node000004" title=" " alt="" coords="332,108,362,126,389,150,400,169,408,189,415,225,410,226,403,191,395,171,385,154,359,130,329,112"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="203,5,373,31"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="291,44,291,79,285,79,285,44"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="270,189,236,227,232,223,266,186"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="389,261,336,301,333,296,386,257"/>
+</map>

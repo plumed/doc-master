@@ -1,0 +1,4 @@
+#SETTINGS MOLFILE=regtest/basic/rt-lennard-jones-topology/conf.pdb
+MOLINFO STRUCTURE=regtest/basic/rt-lennard-jones-topology/conf.pdb TOPOLOGY=regtest/basic/rt-lennard-jones-topology/processed.top
+lj: LENNARD_JONES GROUPA=1-10 GROUPB=11-108 CUTOFF=2.5 NLISTCELLS NL_CUTOFF=3.0
+PRINT ARG=lj FILE=COLVAR

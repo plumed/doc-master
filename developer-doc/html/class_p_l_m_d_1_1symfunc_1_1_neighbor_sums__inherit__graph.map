@@ -1,0 +1,35 @@
+<map id="PLMD::symfunc::NeighborSums&lt; PF &gt;" name="PLMD::symfunc::NeighborSums&lt; PF &gt;">
+<area shape="rect" id="Node000001" title="The action: COORDINATIONNUMBER_SUMS, Qn_SUMS on the CPU (OpenMP, MPI)." alt="" coords="917,152,1144,192"/>
+<area shape="rect" id="Node000009" href="$class_p_l_m_d_1_1openacc_1_1_neighbor_sums_a_c_c.html" title=" " alt="" coords="1688,9,1912,49"/>
+<area shape="poly" id="edge10_Node000001_Node000009" title=" " alt="" coords="1061,141,1119,95,1155,73,1192,55,1256,35,1321,20,1388,10,1455,5,1581,4,1688,12,1688,17,1581,10,1455,10,1389,16,1322,25,1257,40,1194,60,1157,78,1122,100,1065,145"/>
+<area shape="rect" id="Node000010" href="$class_p_l_m_d_1_1openacc_1_1_neighbor_sums_a_c_c.html" title=" " alt="" coords="1675,90,1925,145"/>
+<area shape="poly" id="edge11_Node000001_Node000010" title=" " alt="" coords="1158,161,1674,124,1675,129,1158,166"/>
+<area shape="rect" id="Node000011" href="$class_p_l_m_d_1_1symfunc_1_1_neighbor_sums_c_p_u.html" title=" " alt="" coords="1687,197,1913,237"/>
+<area shape="poly" id="edge12_Node000001_Node000011" title=" " alt="" coords="1158,177,1686,208,1686,213,1158,182"/>
+<area shape="rect" id="Node000012" href="$class_p_l_m_d_1_1symfunc_1_1_neighbor_sums_c_p_u.html" title=" " alt="" coords="1683,273,1917,313"/>
+<area shape="poly" id="edge13_Node000001_Node000012" title=" " alt="" coords="1063,200,1121,246,1156,268,1194,284,1257,301,1322,313,1388,320,1453,323,1577,320,1683,310,1684,315,1577,325,1453,328,1387,325,1321,318,1256,306,1192,289,1154,273,1118,251,1060,204"/>
+<area shape="rect" id="Node000013" href="$class_p_l_m_d_1_1openacc_1_1_neighbor_sums_a_c_c.html" title=" " alt="" coords="1195,69,1419,109"/>
+<area shape="poly" id="edge14_Node000001_Node000013" title=" " alt="" coords="1105,145,1167,126,1231,107,1233,112,1169,131,1106,150"/>
+<area shape="rect" id="Node000014" href="$class_p_l_m_d_1_1symfunc_1_1_neighbor_sums_c_p_u.html" title="The actions of the core (the plugin derives its own from NeighborSums)" alt="" coords="1193,235,1420,275"/>
+<area shape="poly" id="edge17_Node000001_Node000014" title=" " alt="" coords="1106,194,1169,214,1233,232,1231,237,1167,219,1105,199"/>
+<area shape="rect" id="Node000002" href="$class_p_l_m_d_1_1_action_with_vector.html" title=" " alt="" coords="665,118,844,143"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="854,143,917,153,917,158,853,148"/>
+<area shape="rect" id="Node000003" href="$class_p_l_m_d_1_1_action_atomistic.html" title="Action used to create objects that access the positions of the atoms from the MD code." alt="" coords="402,69,573,94"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="571,94,685,115,684,121,570,99"/>
+<area shape="rect" id="Node000004" href="$class_p_l_m_d_1_1_action.html" title="Base class for all the input Actions." alt="" coords="225,118,333,143"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="344,112,382,103,430,92,431,97,383,108,345,117"/>
+<area shape="rect" id="Node000006" href="$class_p_l_m_d_1_1_action_with_value.html" title="Used to create a PLMD::Action that has some scalar or vectorial output that may or may not have some ..." alt="" coords="400,118,575,143"/>
+<area shape="poly" id="edge6_Node000006_Node000004" title=" " alt="" coords="347,128,400,128,400,133,347,133"/>
+<area shape="rect" id="Node000007" href="$class_p_l_m_d_1_1_action_with_arguments.html" title=" " alt="" coords="383,167,592,193"/>
+<area shape="poly" id="edge8_Node000007_Node000004" title=" " alt="" coords="347,144,434,165,432,170,346,149"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="5,118,176,143"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="190,128,225,128,225,133,190,133"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="588,128,665,128,665,133,588,133"/>
+<area shape="poly" id="edge7_Node000002_Node000007" title=" " alt="" coords="570,162,684,141,685,146,571,168"/>
+<area shape="rect" id="Node000008" href="$class_p_l_m_d_1_1symfunc_1_1_neighbor_sums_denominators.html" title="The sums of Q1,...,Q6 can also give the coordination numbers (their denominators) in the same pass ov..." alt="" coords="641,168,868,208"/>
+<area shape="poly" id="edge9_Node000001_Node000008" title=" " alt="" coords="882,178,917,176,917,181,882,183"/>
+<area shape="poly" id="edge15_Node000013_Node000009" title=" " alt="" coords="1432,71,1444,70,1687,40,1688,45,1444,75,1433,76"/>
+<area shape="poly" id="edge16_Node000013_Node000010" title=" " alt="" coords="1433,98,1444,99,1674,111,1674,116,1444,104,1432,103"/>
+<area shape="poly" id="edge18_Node000014_Node000011" title=" " alt="" coords="1434,244,1650,228,1686,225,1687,231,1651,233,1434,249"/>
+<area shape="poly" id="edge19_Node000014_Node000012" title=" " alt="" coords="1434,262,1683,282,1683,287,1434,267"/>
+</map>

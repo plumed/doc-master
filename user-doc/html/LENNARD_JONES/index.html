@@ -1,0 +1,882 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+<meta name="robots" content="noindex">
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Action: LENNARD_JONES - PLUMED manual</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/plumedtohtml.css">
+    
+      <link rel="stylesheet" href="../assets/mermaid.css">
+    
+      <link rel="stylesheet" href="../assets/dropdown.css">
+    
+      <link rel="stylesheet" href="../assets/plumedManual.css">
+    
+      <link rel="stylesheet" href="https://cdn.datatables.net/v/dt/jq-3.7.0/jszip-3.10.1/dt-2.3.1/b-3.2.3/b-html5-3.2.3/datatables.min.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#action-lennard_jones" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="PLUMED manual" class="md-header__button md-logo" aria-label="PLUMED manual" data-md-component="logo">
+      
+  <img src="../assets/pigeon.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            PLUMED manual
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Action: LENNARD_JONES
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/plumed/plumed2" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="PLUMED manual" class="md-nav__button md-logo" aria-label="PLUMED manual" data-md-component="logo">
+      
+  <img src="../assets/pigeon.png" alt="logo">
+
+    </a>
+    PLUMED manual
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/plumed/plumed2" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Introduction
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="https://www.plumed-tutorials.org/lessons/20/001/data/NAVIGATION.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Installation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../modules/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Modules
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../actionlist/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Actions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="https://www.plumed-tutorials.org/lessons/21/001/data/NAVIGATION.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Getting started
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="https://www.plumed-tutorials.org" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tutorials
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="https://www.plumed-nest.org" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Examples
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../developer-doc/html/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Developer docs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#details-and-examples" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Details and examples
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#examples" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Examples
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#input" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Input
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#full-list-of-keywords" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Full list of keywords
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="action-lennard_jones"><a href="../actions/">Action</a>: LENNARD_JONES</h1>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"><a href="../modules/#using-actions-from-a-module"><strong>Module</strong></a></th>
+<th style="text-align: center;"><a href="../module_colvar/"><strong>colvar</strong></a></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Description</strong></td>
+<td style="text-align: center;"><strong>Usage</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">Calculate the Lennard-Jones interaction energy between the atoms in GROUPA and GROUPB.</td>
+<td style="text-align: center;"><img alt="used in 0 tutorials" src="https://img.shields.io/badge/tutorials-0-red.svg" /><img alt="used in 0 eggs" src="https://img.shields.io/badge/nest-0-red.svg" /></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>output value</strong></td>
+<td style="text-align: center;"><strong>type</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">the Lennard-Jones energy</td>
+<td style="text-align: center;">scalar</td>
+</tr>
+</tbody>
+</table>
+<h2 id="details-and-examples">Details and examples</h2>
+<p>Calculate the Lennard-Jones interaction energy between the atoms in GROUPA and GROUPB.</p>
+<p>This action calculates</p>
+<p>
+<script type="math/tex; mode=display">
+E = \sum_{i\in A} \sum_{j \in B} \left[ V(r_{ij}) - V(r_c) \right] \quad \textrm{for} \quad r_{ij} \le r_c
+\qquad \textrm{with} \qquad
+V(r) = \frac{C_{12}}{r^{12}} - \frac{C_6}{r^6} = 4\epsilon \left[ \left(\frac{\sigma}{r}\right)^{12} - \left(\frac{\sigma}{r}\right)^6 \right]
+</script>
+</p>
+<p>The pairs farther than the cutoff <script type="math/tex">r_c</script> (CUTOFF) do not contribute. With MODIFIER=SHIFT (the default) the potential is shifted
+by <script type="math/tex">V(r_c)</script>, so that the energy goes to zero continuously at the cutoff (the forces do not change, and are not zero at the cutoff).
+This is what simplemd does, and what GROMACS does with the Verlet cutoff scheme and its default <code>vdw-modifier = Potential-shift</code>.
+With MODIFIER=NONE the potential is not shifted.</p>
+<p>The parameters are given either as SIGMA and EPSILON, or as C6 and C12 (<script type="math/tex">C_6=4\epsilon\sigma^6</script> and <script type="math/tex">C_{12}=4\epsilon\sigma^{12}</script>),
+in PLUMED units (see <a href="../UNITS/">UNITS</a>): SIGMA and CUTOFF are lengths, EPSILON is an energy, C6 is an energy times a length to the sixth power
+and C12 an energy times a length to the twelfth power. All the atoms then have the same parameters.</p>
+<p>If none of these parameters is given, each pair of atoms has the parameters of its atom types in the GROMACS topology given to <a href="../MOLINFO/">MOLINFO</a> with TOPOLOGY:
+the topology written by <code>gmx grompp -pp processed.top</code>, where the <code>#include</code> files are expanded. The parameters are those of <code>[ nonbond_params ]</code>
+when the pair of types is there (e.g. the NBFIX corrections of CHARMM, or Martini 3), otherwise they are obtained from those of the two types in <code>[ atomtypes ]</code>
+with the combination rule of <code>[ defaults ]</code>, as GROMACS does.</p>
+<p>The value is an energy, with its derivatives with respect to the positions and to the box: it can be used as a bias with <a href="../BIASVALUE/">BIASVALUE</a>,
+so that the atoms feel the Lennard-Jones forces.</p>
+<p>If GROUPB is empty, the energy is calculated over the <script type="math/tex">\frac{N(N-1)}{2}</script> pairs of atoms in GROUPA.
+If there are common atoms between GROUPA and GROUPB, the interaction of an atom with itself is discarded.
+No other pair is excluded: if the atoms of a pair are bonded, or close along a molecule, their interaction is computed anyway.
+This action is thus meant for the interaction between different molecules, or between parts of a system that are far along the chain.</p>
+<p>For large groups use a neighbor list (NLIST or NLISTCELLS, see <a href="../COORDINATION/">COORDINATION</a>). NL_CUTOFF must be larger than CUTOFF:
+the difference is a skin, and the list is exact as long as no pair of atoms gets closer by more than the skin between two updates.
+Without NL_STRIDE the list is updated when an atom has moved by more than half the skin, so that it is always exact.</p>
+<h2 id="examples">Examples</h2>
+<p>The following input calculates the Lennard-Jones energy between the oxygens of a box of water molecules,
+with the parameters of the TIP4P oxygens, and prints it</p>
+<div class="plumedInputContainer">
+<div class="plumedpreheader">
+<div class="headerInfo" id="value_details_LENNARD_JONES.md_working_1.dat"> Click on the labels of the actions for more information on what each action computes </div>
+<div class="containerBadge">
+<div class="headerBadge"><a href="../LENNARD_JONES.md_working_1.dat.plumed.stderr"><img src="https://img.shields.io/badge/2.12-passing-green.svg" alt="tested on2.12" /></a></div>
+</div>
+</div>
+<pre class="plumedlisting">
+<b name="LENNARD_JONES.md_working_1.datow" onclick='showPath("LENNARD_JONES.md_working_1.dat","LENNARD_JONES.md_working_1.datow","LENNARD_JONES.md_working_1.datow","violet")'>ow</b><span style="display:none;" id="LENNARD_JONES.md_working_1.datow">The GROUP action with label <b>ow</b> calculates the following quantities:<table  align="center" frame="void" width="95%" cellpadding="5%"><tr><td width="5%"><b> Quantity </b>  </td><td width="5%"><b> Type </b>  </td><td><b> Description </b> </td></tr><tr><td width="5%">ow</td><td width="5%"><font color="violet">atoms</font></td><td>indices of atoms specified in GROUP</td></tr></table></span>: <span class="plumedtooltip" style="color:green">GROUP<span class="right">Define a group of atoms so that a particular list of atoms can be referenced with a single label in definitions of CVs or virtual atoms. <a href="https://www.plumed.org/doc-master/user-doc/html/GROUP" style="color:green">More details</a><i></i></span></span> <span class="plumedtooltip">ATOMS<span class="right">the numerical indexes for the set of atoms in the group<i></i></span></span>=1-1152:3
+<span id="LENNARD_JONES.md_working_1.datdeflj_short"><b name="LENNARD_JONES.md_working_1.datlj" onclick='showPath("LENNARD_JONES.md_working_1.dat","LENNARD_JONES.md_working_1.datlj","LENNARD_JONES.md_working_1.datlj","black")'>lj</b><span style="display:none;" id="LENNARD_JONES.md_working_1.datlj">The LENNARD_JONES action with label <b>lj</b> calculates the following quantities:<table  align="center" frame="void" width="95%" cellpadding="5%"><tr><td width="5%"><b> Quantity </b>  </td><td width="5%"><b> Type </b>  </td><td><b> Description </b> </td></tr><tr><td width="5%">lj</td><td width="5%"><font color="black">scalar</font></td><td>the Lennard-Jones energy</td></tr></table></span>: <span class="plumedtooltip" style="color:green">LENNARD_JONES<span class="right">Calculate the Lennard-Jones interaction energy between the atoms in GROUPA and GROUPB. This action has <a class="toggler" href='javascript:;' onclick='toggleDisplay("LENNARD_JONES.md_working_1.datdeflj");'>hidden defaults</a>. <a href="https://www.plumed.org/doc-master/user-doc/html/LENNARD_JONES">More details</a><i></i></span></span> <span class="plumedtooltip">GROUPA<span class="right">First list of atoms<i></i></span></span>=<b name="LENNARD_JONES.md_working_1.datow">ow</b> <span class="plumedtooltip">SIGMA<span class="right">The distance at which the potential is zero (use it with EPSILON)<i></i></span></span>=0.315365 <span class="plumedtooltip">EPSILON<span class="right">The depth of the potential well (use it with SIGMA)<i></i></span></span>=0.648520 <span class="plumedtooltip">CUTOFF<span class="right">The distance beyond which the pairs do not contribute<i></i></span></span>=0.9 <span class="plumedtooltip">NLISTCELLS<span class="right"> Use a neighbor list to speed up the calculation - use the cell list implementation instead of the classical one<i></i></span></span> <span class="plumedtooltip">NL_CUTOFF<span class="right">The cutoff for the neighbor list<i></i></span></span>=1.0
+</span><span id="LENNARD_JONES.md_working_1.datdeflj_long" style="display:none;"><b name="LENNARD_JONES.md_working_1.datlj" onclick='showPath("LENNARD_JONES.md_working_1.dat","LENNARD_JONES.md_working_1.datlj","LENNARD_JONES.md_working_1.datlj","black")'>lj</b>: <span class="plumedtooltip" style="color:green">LENNARD_JONES<span class="right">Calculate the Lennard-Jones interaction energy between the atoms in GROUPA and GROUPB. This action uses the <a class="toggler" href='javascript:;' onclick='toggleDisplay("LENNARD_JONES.md_working_1.datdeflj");'>defaults shown here</a>. <a href="https://www.plumed.org/doc-master/user-doc/html/LENNARD_JONES">More details</a><i></i></span></span> <span class="plumedtooltip">GROUPA<span class="right">First list of atoms<i></i></span></span>=<b name="LENNARD_JONES.md_working_1.datow">ow</b> <span class="plumedtooltip">SIGMA<span class="right">The distance at which the potential is zero (use it with EPSILON)<i></i></span></span>=0.315365 <span class="plumedtooltip">EPSILON<span class="right">The depth of the potential well (use it with SIGMA)<i></i></span></span>=0.648520 <span class="plumedtooltip">CUTOFF<span class="right">The distance beyond which the pairs do not contribute<i></i></span></span>=0.9 <span class="plumedtooltip">NLISTCELLS<span class="right"> Use a neighbor list to speed up the calculation - use the cell list implementation instead of the classical one<i></i></span></span> <span class="plumedtooltip">NL_CUTOFF<span class="right">The cutoff for the neighbor list<i></i></span></span>=1.0  <span class="plumedtooltip">MODIFIER<span class="right"> SHIFT to shift the potential so that it is zero at the cutoff, NONE to leave it as it is<i></i></span></span>=SHIFT
+</span><span class="plumedtooltip" style="color:green">PRINT<span class="right">Print quantities to a file. <a href="https://www.plumed.org/doc-master/user-doc/html/PRINT" style="color:green">More details</a><i></i></span></span> <span class="plumedtooltip">ARG<span class="right">the labels of the values that you would like to print to the file<i></i></span></span>=<b name="LENNARD_JONES.md_working_1.datlj">lj</b> <span class="plumedtooltip">FILE<span class="right">the name of the file on which to output these quantities<i></i></span></span>=COLVAR <span class="plumedtooltip">STRIDE<span class="right"> the frequency with which the quantities of interest should be output<i></i></span></span>=100
+</pre></div>
+
+<p>The same parameters can be given as C6 and C12, here between a ligand and a protein, without shifting the potential.
+The energy is then added to the potential energy of the system, so that the atoms feel the corresponding forces</p>
+<div class="plumedInputContainer">
+<div class="plumedpreheader">
+<div class="headerInfo" id="value_details_LENNARD_JONES.md_working_2.dat"> Click on the labels of the actions for more information on what each action computes </div>
+<div class="containerBadge">
+<div class="headerBadge"><a href="../LENNARD_JONES.md_working_2.dat.plumed.stderr"><img src="https://img.shields.io/badge/2.12-passing-green.svg" alt="tested on2.12" /></a></div>
+</div>
+</div>
+<pre class="plumedlisting">
+<b name="LENNARD_JONES.md_working_2.datlj" onclick='showPath("LENNARD_JONES.md_working_2.dat","LENNARD_JONES.md_working_2.datlj","LENNARD_JONES.md_working_2.datlj","black")'>lj</b><span style="display:none;" id="LENNARD_JONES.md_working_2.datlj">The LENNARD_JONES action with label <b>lj</b> calculates the following quantities:<table  align="center" frame="void" width="95%" cellpadding="5%"><tr><td width="5%"><b> Quantity </b>  </td><td width="5%"><b> Type </b>  </td><td><b> Description </b> </td></tr><tr><td width="5%">lj</td><td width="5%"><font color="black">scalar</font></td><td>the Lennard-Jones energy</td></tr></table></span>: <span class="plumedtooltip" style="color:green">LENNARD_JONES<span class="right">Calculate the Lennard-Jones interaction energy between the atoms in GROUPA and GROUPB. <a href="https://www.plumed.org/doc-master/user-doc/html/LENNARD_JONES" style="color:green">More details</a><i></i></span></span> <span class="plumedtooltip">GROUPA<span class="right">First list of atoms<i></i></span></span>=1-30 <span class="plumedtooltip">GROUPB<span class="right">Second list of atoms (if empty, N*(N-1)/2 pairs in GROUPA are counted)<i></i></span></span>=31-2000 <span class="plumedtooltip">C6<span class="right">The coefficient of the attractive term, 4*EPSILON*SIGMA^6 (use it with C12)<i></i></span></span>=0.0026 <span class="plumedtooltip">C12<span class="right">The coefficient of the repulsive term, 4*EPSILON*SIGMA^12 (use it with C6)<i></i></span></span>=2.6e-6 <span class="plumedtooltip">CUTOFF<span class="right">The distance beyond which the pairs do not contribute<i></i></span></span>=1.0 <span class="plumedtooltip">MODIFIER<span class="right"> SHIFT to shift the potential so that it is zero at the cutoff, NONE to leave it as it is<i></i></span></span>=NONE
+<span class="plumedtooltip" style="color:green">BIASVALUE<span class="right">Takes the value of one variable and use it as a bias <a href="https://www.plumed.org/doc-master/user-doc/html/BIASVALUE" style="color:green">More details</a><i></i></span></span> <span class="plumedtooltip">ARG<span class="right">the labels of the scalar arguments whose values will be used as a bias on the system (a vector must have a single element)<i></i></span></span>=<b name="LENNARD_JONES.md_working_2.datlj">lj</b>
+</pre></div>
+
+<p>The following input calculates the Lennard-Jones energy between a ligand and the rest of the system with the parameters of the force field,
+read from the processed GROMACS topology, with the cutoff of the simulation and a neighbor list updated when an atom moves by more than half the skin</p>
+<div class="plumedInputContainer">
+<div class="plumedpreheader">
+<div class="headerInfo" id="value_details_LENNARD_JONES.md_working_3.dat"> Click on the labels of the actions for more information on what each action computes </div>
+<div class="containerBadge">
+<div class="headerBadge"><a href="../LENNARD_JONES.md_working_3.dat.plumed.stderr"><img src="https://img.shields.io/badge/2.12-passing-green.svg" alt="tested on2.12" /></a></div>
+</div>
+</div>
+<pre class="plumedlisting">
+<span style="color:blue" class="comment">#SETTINGS MOLFILE=regtest/basic/rt-lennard-jones-topology/conf.pdb</span>
+<span class="plumedtooltip" style="color:green">MOLINFO<span class="right">This command is used to provide information on the molecules that are present in your system. <a href="https://www.plumed.org/doc-master/user-doc/html/MOLINFO" style="color:green">More details</a><i></i></span></span> <span class="plumedtooltip">STRUCTURE<span class="right">a file in pdb format containing a reference structure<i></i></span></span>=<div class="plumedtooltip">regtest/basic/rt-lennard-jones-topology/conf.pdb<div class="right"> Click <a onclick='openModal("LENNARD_JONES.md_working_3.datregtest/basic/rt-lennard-jones-topology/conf.pdb1")'>here</a> to see an extract from this file.<i></i></div></div><div id="LENNARD_JONES.md_working_3.datregtest/basic/rt-lennard-jones-topology/conf.pdb1" class="plumedmodal">  <div class="plumedmodal-content"><div class="plumedmodal-header">  <span class="close" onclick='closeModal("LENNARD_JONES.md_working_3.datregtest/basic/rt-lennard-jones-topology/conf.pdb1")'>&times;</span>  <h2>FILE: regtest/basic/rt-lennard-jones-topology/conf.pdb</h2></div><div class="plumedmodal-body">    <pre>ATOM      1  C1  LIG A   1      -0.344  -0.030   0.090  1.00  0.00
+ATOM      2  O2  LIG A   1       9.125  -0.152   8.441  1.00  0.00
+ATOM      3  C3  LIG A   1       8.323   8.489   0.428  1.00  0.00
+ATOM      4  O4  LIG A   1       0.353   8.960   7.953  1.00  0.00
+ATOM      5  C5  LIG A   1      -0.019   0.445  16.216  1.00  0.00
+...
+ATOM    105  OW  SOL A  96      33.343  33.571  33.670  1.00  0.00
+ATOM    106  OW  SOL A  97      42.496  32.951  42.236  1.00  0.00
+ATOM    107  OW  SOL A  98      41.798  41.128  33.823  1.00  0.00
+ATOM    108  OW  SOL A  99      33.957  41.746  41.775  1.00  0.00
+END
+</pre></div>  </div></div> <span class="plumedtooltip">TOPOLOGY<span class="right">a GROMACS topology written by gmx grompp -pp (with the #include files expanded): it gives the atom types and the Lennard-Jones parameters of all the atoms of the system, e<i></i></span></span>=regtest/basic/rt-lennard-jones-topology/processed.top
+<span id="LENNARD_JONES.md_working_3.datdeflj_short"><span style="display:none;" id="LENNARD_JONES.md_working_3.dat">The MOLINFO action with label <b></b> calculates something</span><b name="LENNARD_JONES.md_working_3.datlj" onclick='showPath("LENNARD_JONES.md_working_3.dat","LENNARD_JONES.md_working_3.datlj","LENNARD_JONES.md_working_3.datlj","black")'>lj</b><span style="display:none;" id="LENNARD_JONES.md_working_3.datlj">The LENNARD_JONES action with label <b>lj</b> calculates the following quantities:<table  align="center" frame="void" width="95%" cellpadding="5%"><tr><td width="5%"><b> Quantity </b>  </td><td width="5%"><b> Type </b>  </td><td><b> Description </b> </td></tr><tr><td width="5%">lj</td><td width="5%"><font color="black">scalar</font></td><td>the Lennard-Jones energy</td></tr></table></span>: <span class="plumedtooltip" style="color:green">LENNARD_JONES<span class="right">Calculate the Lennard-Jones interaction energy between the atoms in GROUPA and GROUPB. This action has <a class="toggler" href='javascript:;' onclick='toggleDisplay("LENNARD_JONES.md_working_3.datdeflj");'>hidden defaults</a>. <a href="https://www.plumed.org/doc-master/user-doc/html/LENNARD_JONES">More details</a><i></i></span></span> <span class="plumedtooltip">GROUPA<span class="right">First list of atoms<i></i></span></span>=1-10 <span class="plumedtooltip">GROUPB<span class="right">Second list of atoms (if empty, N*(N-1)/2 pairs in GROUPA are counted)<i></i></span></span>=11-108 <span class="plumedtooltip">CUTOFF<span class="right">The distance beyond which the pairs do not contribute<i></i></span></span>=2.5 <span class="plumedtooltip">NLISTCELLS<span class="right"> Use a neighbor list to speed up the calculation - use the cell list implementation instead of the classical one<i></i></span></span> <span class="plumedtooltip">NL_CUTOFF<span class="right">The cutoff for the neighbor list<i></i></span></span>=3.0
+</span><span id="LENNARD_JONES.md_working_3.datdeflj_long" style="display:none;"><b name="LENNARD_JONES.md_working_3.datlj" onclick='showPath("LENNARD_JONES.md_working_3.dat","LENNARD_JONES.md_working_3.datlj","LENNARD_JONES.md_working_3.datlj","black")'>lj</b>: <span class="plumedtooltip" style="color:green">LENNARD_JONES<span class="right">Calculate the Lennard-Jones interaction energy between the atoms in GROUPA and GROUPB. This action uses the <a class="toggler" href='javascript:;' onclick='toggleDisplay("LENNARD_JONES.md_working_3.datdeflj");'>defaults shown here</a>. <a href="https://www.plumed.org/doc-master/user-doc/html/LENNARD_JONES">More details</a><i></i></span></span> <span class="plumedtooltip">GROUPA<span class="right">First list of atoms<i></i></span></span>=1-10 <span class="plumedtooltip">GROUPB<span class="right">Second list of atoms (if empty, N*(N-1)/2 pairs in GROUPA are counted)<i></i></span></span>=11-108 <span class="plumedtooltip">CUTOFF<span class="right">The distance beyond which the pairs do not contribute<i></i></span></span>=2.5 <span class="plumedtooltip">NLISTCELLS<span class="right"> Use a neighbor list to speed up the calculation - use the cell list implementation instead of the classical one<i></i></span></span> <span class="plumedtooltip">NL_CUTOFF<span class="right">The cutoff for the neighbor list<i></i></span></span>=3.0  <span class="plumedtooltip">MODIFIER<span class="right"> SHIFT to shift the potential so that it is zero at the cutoff, NONE to leave it as it is<i></i></span></span>=SHIFT
+</span><span class="plumedtooltip" style="color:green">PRINT<span class="right">Print quantities to a file. <a href="https://www.plumed.org/doc-master/user-doc/html/PRINT" style="color:green">More details</a><i></i></span></span> <span class="plumedtooltip">ARG<span class="right">the labels of the values that you would like to print to the file<i></i></span></span>=<b name="LENNARD_JONES.md_working_3.datlj">lj</b> <span class="plumedtooltip">FILE<span class="right">the name of the file on which to output these quantities<i></i></span></span>=COLVAR
+</pre></div>
+
+<h2 id="input">Input</h2>
+<p>The <a href="../specifying_atoms/">atoms</a> that serve as the input for this action are specified using one or more of the keywords in the following table.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Keyword</th>
+<th style="text-align: center;">Type</th>
+<th style="text-align: left;">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">GROUPA</td>
+<td style="text-align: center;">atoms</td>
+<td style="text-align: left;">First list of atoms</td>
+</tr>
+<tr>
+<td style="text-align: left;">GROUPB</td>
+<td style="text-align: center;">atoms</td>
+<td style="text-align: left;">Second list of atoms (if empty, N*(N-1)/2 pairs in GROUPA are counted)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="full-list-of-keywords">Full list of keywords</h2>
+<p>The following table describes the <a href="../parsing/">keywords and options</a> that can be used with this action </p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Keyword</th>
+<th style="text-align: center;">Type</th>
+<th style="text-align: center;">Default</th>
+<th style="text-align: left;">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">GROUPA</td>
+<td style="text-align: center;">input</td>
+<td style="text-align: center;">none</td>
+<td style="text-align: left;">First list of atoms</td>
+</tr>
+<tr>
+<td style="text-align: left;">GROUPB</td>
+<td style="text-align: center;">input</td>
+<td style="text-align: center;">none</td>
+<td style="text-align: left;">Second list of atoms (if empty, N*(N-1)/2 pairs in GROUPA are counted)</td>
+</tr>
+<tr>
+<td style="text-align: left;">CUTOFF</td>
+<td style="text-align: center;">compulsory</td>
+<td style="text-align: center;">none</td>
+<td style="text-align: left;">The distance beyond which the pairs do not contribute</td>
+</tr>
+<tr>
+<td style="text-align: left;">MODIFIER</td>
+<td style="text-align: center;">compulsory</td>
+<td style="text-align: center;">SHIFT</td>
+<td style="text-align: left;">SHIFT to shift the potential so that it is zero at the cutoff, NONE to leave it as it is</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="plumedtooltip missingExample">NUMERICAL_DERIVATIVES<span class="right">This keyword do not have examples</span></span></td>
+<td style="text-align: center;">optional</td>
+<td style="text-align: center;">false</td>
+<td style="text-align: left;">calculate the derivatives for these quantities numerically</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="plumedtooltip missingExample">NOPBC<span class="right">This keyword do not have examples</span></span></td>
+<td style="text-align: center;">optional</td>
+<td style="text-align: center;">false</td>
+<td style="text-align: left;">ignore the periodic boundary conditions when calculating distances</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="plumedtooltip missingExample">SERIAL<span class="right">This keyword do not have examples</span></span></td>
+<td style="text-align: center;">optional</td>
+<td style="text-align: center;">false</td>
+<td style="text-align: left;">Perform the calculation in serial - for debug purpose</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="plumedtooltip missingExample">PAIR<span class="right">This keyword do not have examples</span></span></td>
+<td style="text-align: center;">optional</td>
+<td style="text-align: center;">false</td>
+<td style="text-align: left;">Pair only 1st element of the 1st group with 1st element in the second, etc</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="plumedtooltip missingExample">NLIST<span class="right">This keyword do not have examples</span></span></td>
+<td style="text-align: center;">optional</td>
+<td style="text-align: center;">false</td>
+<td style="text-align: left;">Use a neighbor list to speed up the calculation</td>
+</tr>
+<tr>
+<td style="text-align: left;">NLISTCELLS</td>
+<td style="text-align: center;">optional</td>
+<td style="text-align: center;">false</td>
+<td style="text-align: left;">Use a neighbor list to speed up the calculation - use the cell list implementation instead of the classical one</td>
+</tr>
+<tr>
+<td style="text-align: left;">NL_CUTOFF</td>
+<td style="text-align: center;">optional</td>
+<td style="text-align: center;">not used</td>
+<td style="text-align: left;">The cutoff for the neighbor list</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="plumedtooltip missingExample">NL_STRIDE<span class="right">This keyword do not have examples</span></span></td>
+<td style="text-align: center;">optional</td>
+<td style="text-align: center;">not used</td>
+<td style="text-align: left;">The frequency with which we are updating the atoms in the neighbor list</td>
+</tr>
+<tr>
+<td style="text-align: left;">SIGMA</td>
+<td style="text-align: center;">optional</td>
+<td style="text-align: center;">not used</td>
+<td style="text-align: left;">The distance at which the potential is zero (use it with EPSILON)</td>
+</tr>
+<tr>
+<td style="text-align: left;">EPSILON</td>
+<td style="text-align: center;">optional</td>
+<td style="text-align: center;">not used</td>
+<td style="text-align: left;">The depth of the potential well (use it with SIGMA)</td>
+</tr>
+<tr>
+<td style="text-align: left;">C6</td>
+<td style="text-align: center;">optional</td>
+<td style="text-align: center;">not used</td>
+<td style="text-align: left;">The coefficient of the attractive term, 4<em>EPSILON</em>SIGMA^6 (use it with C12)</td>
+</tr>
+<tr>
+<td style="text-align: left;">C12</td>
+<td style="text-align: center;">optional</td>
+<td style="text-align: center;">not used</td>
+<td style="text-align: left;">The coefficient of the repulsive term, 4<em>EPSILON</em>SIGMA^12 (use it with C6)</td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": [], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../assets/plumedtohtml.js"></script>
+      
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.9.1/jquery.min.js"></script>
+      
+        <script src="../assets/tablecode.js"></script>
+      
+        <script src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS_HTML"></script>
+      
+        <script src="https://cdn.datatables.net/v/dt/jq-3.7.0/jszip-3.10.1/dt-2.3.1/b-3.2.3/b-html5-3.2.3/datatables.min.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/mermaid@11.4.0/dist/mermaid.min.js"></script>
+      
+        <script src="../assets/mermaid.js"></script>
+      
+    
+  </body>
+</html>
