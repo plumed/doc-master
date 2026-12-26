@@ -1,0 +1,5 @@
+<map id="PLMD::isdb::SAXSDebyeBackend" name="PLMD::isdb::SAXSDebyeBackend">
+<area shape="rect" id="Node000001" title="Interface of an accelerated (e.g." alt="" coords="5,79,240,104"/>
+<area shape="rect" id="Node000002" href="$class_p_l_m_d_1_1_gpu_backend.html" title="Base of the interfaces of the GPU implementations (backends) of a part of an action." alt="" coords="49,5,197,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="125,44,125,79,120,79,120,44"/>
+</map>

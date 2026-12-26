@@ -1,0 +1,35 @@
+<map id="PLMD::switchContainers::baseSwitch&lt; switching &gt;" name="PLMD::switchContainers::baseSwitch&lt; switching &gt;">
+<area shape="rect" id="Node000001" title="container for the actual switching function used by PLMD::SwitchingFunction" alt="" coords="5,229,201,269"/>
+<area shape="rect" id="Node000002" href="$struct_p_l_m_d_1_1switch_containers_1_1base_switch.html" title=" " alt="" coords="427,5,654,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="118,216,159,150,189,116,224,88,272,64,324,46,377,34,427,27,428,32,378,39,326,51,274,69,227,93,193,120,164,153,122,219"/>
+<area shape="rect" id="Node000004" href="$struct_p_l_m_d_1_1switch_containers_1_1base_switch.html" title=" " alt="" coords="435,69,646,109"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="134,218,175,185,224,156,276,136,331,119,434,98,436,104,332,125,278,141,227,161,178,190,138,222"/>
+<area shape="rect" id="Node000006" href="$struct_p_l_m_d_1_1switch_containers_1_1base_switch.html" title=" " alt="" coords="413,133,668,173"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="172,222,225,207,320,186,413,169,414,174,321,191,226,212,173,228"/>
+<area shape="rect" id="Node000008" href="$struct_p_l_m_d_1_1switch_containers_1_1base_switch.html" title=" " alt="" coords="411,197,671,237"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="215,239,410,224,411,229,215,244"/>
+<area shape="rect" id="Node000010" href="$struct_p_l_m_d_1_1switch_containers_1_1base_switch.html" title=" " alt="" coords="423,261,658,301"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="215,257,226,257,423,271,423,277,225,263,215,262"/>
+<area shape="rect" id="Node000012" href="$struct_p_l_m_d_1_1switch_containers_1_1base_switch.html" title=" " alt="" coords="427,325,654,365"/>
+<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="169,272,226,289,329,312,428,328,427,334,328,317,225,295,167,277"/>
+<area shape="rect" id="Node000014" href="$struct_p_l_m_d_1_1switch_containers_1_1base_switch.html" title=" " alt="" coords="434,389,647,429"/>
+<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="136,277,177,311,227,342,278,362,331,377,434,397,433,402,330,383,276,367,224,346,174,316,133,281"/>
+<area shape="rect" id="Node000016" href="$struct_p_l_m_d_1_1switch_containers_1_1base_switch.html" title=" " alt="" coords="437,453,644,493"/>
+<area shape="poly" id="edge15_Node000001_Node000016" title=" " alt="" coords="122,281,139,312,163,348,192,382,227,410,277,435,331,452,386,463,437,469,437,475,385,469,330,458,275,440,224,414,188,385,159,351,135,315,117,283"/>
+<area shape="rect" id="Node000003" href="$struct_p_l_m_d_1_1switch_containers_1_1cosinus_switch.html" title=" " alt="" coords="720,5,899,45"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="668,23,720,23,720,28,668,28"/>
+<area shape="rect" id="Node000005" href="$struct_p_l_m_d_1_1switch_containers_1_1cubic_switch.html" title=" " alt="" coords="720,69,899,109"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="660,87,720,87,720,92,660,92"/>
+<area shape="rect" id="Node000007" href="$struct_p_l_m_d_1_1switch_containers_1_1exponential_switch.html" title=" " alt="" coords="720,133,899,173"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="682,151,720,151,720,156,682,156"/>
+<area shape="rect" id="Node000009" href="$struct_p_l_m_d_1_1switch_containers_1_1fastgaussian_switch.html" title=" " alt="" coords="720,197,899,237"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="684,215,720,215,720,220,684,220"/>
+<area shape="rect" id="Node000011" href="$struct_p_l_m_d_1_1switch_containers_1_1gaussian_switch.html" title=" " alt="" coords="720,261,899,301"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="672,279,720,279,720,284,672,284"/>
+<area shape="rect" id="Node000013" href="$struct_p_l_m_d_1_1switch_containers_1_1nativeq_switch.html" title=" " alt="" coords="720,325,899,365"/>
+<area shape="poly" id="edge12_Node000012_Node000013" title=" " alt="" coords="668,343,720,343,720,348,668,348"/>
+<area shape="rect" id="Node000015" href="$struct_p_l_m_d_1_1switch_containers_1_1smap_switch.html" title=" " alt="" coords="720,389,899,429"/>
+<area shape="poly" id="edge14_Node000014_Node000015" title=" " alt="" coords="661,407,720,407,720,412,661,412"/>
+<area shape="rect" id="Node000017" href="$struct_p_l_m_d_1_1switch_containers_1_1tanh_switch.html" title=" " alt="" coords="720,453,899,493"/>
+<area shape="poly" id="edge16_Node000016_Node000017" title=" " alt="" coords="658,471,720,471,720,476,658,476"/>
+</map>

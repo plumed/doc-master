@@ -1,0 +1,7 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$class_p_l_m_d_1_1_gpu_backend.html" title="Base of the interfaces of the GPU implementations (backends) of a part of an action." alt="" coords="5,42,153,67"/>
+<area shape="rect" id="Node000001" href="$class_p_l_m_d_1_1colvar_1_1_coordination_backend.html" title="Interface of the GPU implementations of the sum over the pairs of the actions derived from Coordinati..." alt="" coords="219,5,418,45"/>
+<area shape="poly" id="edge70_Node000000_Node000001" title=" " alt="" coords="167,41,219,35,219,40,167,47"/>
+<area shape="rect" id="Node000002" href="$class_p_l_m_d_1_1isdb_1_1_s_a_x_s_debye_backend.html" title="Interface of an accelerated (e.g." alt="" coords="201,70,436,95"/>
+<area shape="poly" id="edge71_Node000000_Node000002" title=" " alt="" coords="167,62,211,67,210,73,167,68"/>
+</map>
