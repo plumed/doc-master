@@ -1,0 +1,44 @@
+<map id="PLMD::ParallelTaskManager&lt; T &gt;" name="PLMD::ParallelTaskManager&lt; T &gt;">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,575,244,600"/>
+<area shape="rect" id="Node000002" href="$class_p_l_m_d_1_1_gpu_task_manager.html" title=" " alt="" coords="977,62,1141,87"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="127,560,145,460,175,325,194,257,216,196,240,146,266,114,311,82,359,57,410,37,462,23,516,12,571,6,680,4,784,12,878,26,958,43,1017,59,1016,64,956,48,877,31,783,17,680,9,571,11,517,18,464,28,412,42,361,62,314,87,270,117,244,149,220,198,199,259,180,326,150,461,133,561"/>
+<area shape="rect" id="Node000003" href="$class_p_l_m_d_1_1_gpu_task_manager.html" title="The base of the task managers of the GPU modules, with what is done on the CPU." alt="" coords="538,111,755,136"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="123,561,128,481,135,429,147,372,165,313,190,257,223,205,266,161,302,138,342,121,383,110,426,103,509,101,580,108,579,114,509,107,427,109,384,115,343,126,305,143,270,166,228,209,195,259,170,315,152,373,140,430,133,482,128,561"/>
+<area shape="rect" id="Node000006" href="$class_p_l_m_d_1_1_parallel_task_manager.html" title=" " alt="" coords="546,161,747,201"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="125,561,133,491,156,398,174,349,198,301,228,258,266,221,287,210,315,201,386,188,467,181,546,178,546,183,468,186,387,193,316,206,289,215,270,226,232,262,202,304,179,351,161,400,139,492,130,562"/>
+<area shape="rect" id="Node000007" href="$class_p_l_m_d_1_1_parallel_task_manager.html" title=" " alt="" coords="546,225,747,265"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="127,561,138,500,163,421,181,380,204,340,232,305,267,275,287,264,316,256,387,245,468,240,546,240,546,245,468,246,387,251,317,261,289,269,269,279,236,308,208,343,186,382,168,423,143,501,132,562"/>
+<area shape="rect" id="Node000008" href="$class_p_l_m_d_1_1_parallel_task_manager.html" title=" " alt="" coords="546,289,747,329"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="131,561,147,513,175,455,214,397,239,371,267,349,299,331,334,317,407,300,480,294,546,295,546,300,480,299,408,305,336,323,301,336,269,354,242,375,218,400,179,458,152,515,136,562"/>
+<area shape="rect" id="Node000009" href="$class_p_l_m_d_1_1_parallel_task_manager.html" title=" " alt="" coords="546,353,747,393"/>
+<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="138,561,159,529,188,491,224,454,267,424,336,395,409,378,481,369,546,366,546,371,481,374,410,383,337,400,269,429,228,458,192,495,163,532,142,564"/>
+<area shape="rect" id="Node000010" href="$class_p_l_m_d_1_1_parallel_task_manager.html" title=" " alt="" coords="546,417,747,457"/>
+<area shape="poly" id="edge10_Node000001_Node000010" title=" " alt="" coords="150,564,202,527,234,508,267,493,338,471,411,455,546,438,546,444,412,460,339,476,269,498,236,513,205,531,153,568"/>
+<area shape="rect" id="Node000011" href="$class_p_l_m_d_1_1_parallel_task_manager.html" title=" " alt="" coords="546,481,747,521"/>
+<area shape="poly" id="edge11_Node000001_Node000011" title=" " alt="" coords="178,568,267,545,413,521,545,506,546,512,414,527,269,550,179,573"/>
+<area shape="rect" id="Node000012" href="$class_p_l_m_d_1_1_parallel_task_manager.html" title=" " alt="" coords="565,546,729,571"/>
+<area shape="poly" id="edge12_Node000001_Node000012" title=" " alt="" coords="258,577,564,560,565,565,258,583"/>
+<area shape="rect" id="Node000013" href="$class_p_l_m_d_1_1_parallel_task_manager.html" title=" " alt="" coords="546,596,747,636"/>
+<area shape="poly" id="edge13_Node000001_Node000013" title=" " alt="" coords="256,599,268,600,546,611,546,617,268,605,256,604"/>
+<area shape="rect" id="Node000014" href="$class_p_l_m_d_1_1_parallel_task_manager.html" title=" " alt="" coords="523,660,771,700"/>
+<area shape="poly" id="edge14_Node000001_Node000014" title=" " alt="" coords="173,602,269,630,399,653,523,668,522,673,398,658,267,635,172,607"/>
+<area shape="rect" id="Node000015" href="$class_p_l_m_d_1_1_parallel_task_manager.html" title=" " alt="" coords="546,724,747,764"/>
+<area shape="poly" id="edge15_Node000001_Node000015" title=" " alt="" coords="151,608,203,648,235,669,269,685,339,708,412,723,482,733,546,739,546,744,482,739,411,729,338,713,267,690,233,673,200,653,148,612"/>
+<area shape="rect" id="Node000016" href="$class_p_l_m_d_1_1_parallel_task_manager.html" title=" " alt="" coords="546,788,747,828"/>
+<area shape="poly" id="edge16_Node000001_Node000016" title=" " alt="" coords="141,611,161,645,190,685,226,725,269,756,337,784,410,801,481,809,546,811,546,816,481,815,409,807,335,789,267,761,223,729,186,689,157,648,137,614"/>
+<area shape="rect" id="Node000017" href="$class_p_l_m_d_1_1_parallel_task_manager.html" title=" " alt="" coords="546,852,747,892"/>
+<area shape="poly" id="edge17_Node000001_Node000017" title=" " alt="" coords="135,613,151,662,178,722,217,782,241,809,269,831,301,848,336,862,408,878,480,884,546,882,546,888,480,889,407,884,334,867,299,853,267,835,238,813,213,786,173,725,146,664,130,615"/>
+<area shape="rect" id="Node000018" href="$class_p_l_m_d_1_1_parallel_task_manager.html" title=" " alt="" coords="546,916,747,956"/>
+<area shape="poly" id="edge18_Node000001_Node000018" title=" " alt="" coords="131,614,142,676,166,757,184,799,207,839,235,875,270,905,301,924,335,938,370,947,407,953,479,956,546,952,546,957,479,962,406,959,369,952,333,943,298,929,266,910,231,879,203,842,179,801,161,759,137,677,126,615"/>
+<area shape="rect" id="Node000019" href="$class_p_l_m_d_1_1_parallel_task_manager.html" title=" " alt="" coords="543,980,750,1020"/>
+<area shape="poly" id="edge19_Node000001_Node000019" title=" " alt="" coords="128,614,133,692,140,742,152,797,170,852,195,905,227,953,270,992,305,1013,344,1026,385,1034,427,1037,509,1031,579,1017,580,1022,510,1036,427,1042,385,1039,343,1031,303,1017,266,996,223,956,190,908,165,854,147,798,135,743,128,692,123,614"/>
+<area shape="rect" id="Node000020" href="$class_p_l_m_d_1_1_parallel_task_manager.html" title=" " alt="" coords="546,1044,747,1084"/>
+<area shape="poly" id="edge20_Node000001_Node000020" title=" " alt="" coords="132,613,149,714,179,849,198,917,220,978,244,1027,270,1057,289,1067,316,1074,387,1080,467,1079,546,1073,546,1078,468,1084,386,1085,315,1079,287,1072,266,1062,239,1030,215,980,193,919,174,851,144,715,127,614"/>
+<area shape="rect" id="Node000021" href="$class_p_l_m_d_1_1_parallel_task_manager.html" title=" " alt="" coords="546,1108,747,1148"/>
+<area shape="poly" id="edge21_Node000001_Node000021" title=" " alt="" coords="132,613,148,721,176,870,195,945,217,1012,242,1067,256,1087,270,1101,302,1123,338,1138,376,1148,415,1154,492,1154,562,1145,563,1150,493,1159,414,1159,375,1153,336,1143,300,1128,266,1106,252,1090,238,1069,212,1014,190,946,171,871,142,722,127,614"/>
+<area shape="poly" id="edge5_Node000003_Node000002" title=" " alt="" coords="768,107,904,90,977,81,978,87,904,96,769,112"/>
+<area shape="rect" id="Node000004" href="$class_p_l_m_d_1_1_acc_parallel_task_manager.html" title=" " alt="" coords="928,126,1191,151"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="770,125,928,131,928,136,769,131"/>
+<area shape="rect" id="Node000005" href="$class_p_l_m_d_1_1gridtools_1_1_k_d_e_gpu_task_manager.html" title="KDE with USEGPU: this is the part that is done on the CPU." alt="" coords="952,176,1167,216"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="734,136,952,174,951,179,733,141"/>
+</map>

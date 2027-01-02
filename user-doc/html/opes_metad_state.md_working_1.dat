@@ -1,0 +1,1 @@
+plumed opes_metad_state --kernels KERNELS --outfile STATE

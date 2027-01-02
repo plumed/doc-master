@@ -1,0 +1,10 @@
+<map id="PLMD::HasDeviceArrays&lt; D, V, std::void_t&lt; decltype(std::declval&lt; const D &amp; &gt;().forEachArray(std::declval&lt; V &amp; &gt;()))&gt; &gt;" name="PLMD::HasDeviceArrays&lt; D, V, std::void_t&lt; decltype(std::declval&lt; const D &amp; &gt;().forEachArray(std::declval&lt; V &amp; &gt;()))&gt; &gt;">
+<area shape="rect" id="Node000001" title=" " alt="" coords="47,227,261,311"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,124,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="67,44,69,80,77,119,100,176,128,225,123,227,95,178,71,121,64,81,62,45"/>
+<area shape="rect" id="Node000004" href="$struct_p_l_m_d_1_1_has_device_arrays.html" title="Calls visit(p,n) for each array of data: p is the member with its address (or that of a member,..." alt="" coords="86,80,265,120"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="93,37,151,78,148,82,90,41"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="310,87,422,113"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="371,127,367,166,361,186,349,204,331,222,309,236,262,255,260,250,307,231,327,218,345,201,356,184,362,165,365,126"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="161,133,158,145,153,186,153,226,147,226,147,186,153,143,156,132"/>
+</map>

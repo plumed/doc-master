@@ -1,0 +1,5 @@
+<map id="PLMD::gridtools::KDEBackend" name="PLMD::gridtools::KDEBackend">
+<area shape="rect" id="Node000001" title="Interface of the GPU implementations of KDE (see core/GpuBackend.h): they run the two functions above..." alt="" coords="5,79,220,104"/>
+<area shape="rect" id="Node000002" href="$class_p_l_m_d_1_1_gpu_backend.html" title="Base of the interfaces of the GPU implementations (backends) of a part of an action." alt="" coords="39,5,187,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="115,44,115,79,110,79,110,44"/>
+</map>

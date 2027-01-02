@@ -1,0 +1,7 @@
+<map id="PLMD::gridtools::RegularKernel&lt; K, SF &gt;" name="PLMD::gridtools::RegularKernel&lt; K, SF &gt;">
+<area shape="rect" id="Node000001" title="SF is the type of the switching function: SwitchingFunction on the CPU, SwitchingFunctionAccelerable ..." alt="" coords="5,53,188,93"/>
+<area shape="rect" id="Node000002" href="$class_p_l_m_d_1_1gridtools_1_1_regular_kernel.html" title=" " alt="" coords="459,5,694,60"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="201,60,212,59,459,39,459,44,212,65,202,66"/>
+<area shape="rect" id="Node000003" href="$class_p_l_m_d_1_1gridtools_1_1_regular_kernel.html" title=" " alt="" coords="449,84,704,139"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="202,87,212,89,334,99,449,105,449,110,333,104,212,94,201,93"/>
+</map>

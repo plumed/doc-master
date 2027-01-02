@@ -1,0 +1,22 @@
+<map id="PLMD::colvar::CoordinationBase" name="PLMD::colvar::CoordinationBase">
+<area shape="rect" id="Node000001" title=" " alt="" coords="760,80,991,105"/>
+<area shape="rect" id="Node000007" href="$class_p_l_m_d_1_1colvar_1_1_coordination.html" title="Provides the keyword COORDINATION" alt="" coords="1041,5,1239,31"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="927,73,1038,39,1082,28,1083,33,1039,45,929,78"/>
+<area shape="rect" id="Node000008" href="$class_p_l_m_d_1_1colvar_1_1_d_h_energy.html" title="Provides the keyword DHENERGY" alt="" coords="1050,55,1230,80"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="1004,78,1049,73,1050,79,1005,83"/>
+<area shape="rect" id="Node000009" href="$class_p_l_m_d_1_1colvar_1_1_g_h_b_f_i_x.html" title="Provides the keyword GHBFIX" alt="" coords="1057,104,1223,129"/>
+<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="1005,102,1057,107,1057,112,1004,107"/>
+<area shape="rect" id="Node000010" href="$class_p_l_m_d_1_1colvar_1_1_lennard_jones.html" title="Provides the keyword LENNARD_JONES" alt="" coords="1039,153,1241,179"/>
+<area shape="poly" id="edge10_Node000001_Node000010" title=" " alt="" coords="930,107,1039,139,1084,151,1082,156,1038,145,929,112"/>
+<area shape="rect" id="Node000002" href="$class_p_l_m_d_1_1_colvar.html" title=" " alt="" coords="603,80,712,105"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="726,90,760,90,760,95,726,95"/>
+<area shape="rect" id="Node000003" href="$class_p_l_m_d_1_1_action_atomistic.html" title="Action used to create objects that access the positions of the atoms from the MD code." alt="" coords="382,55,553,80"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="567,78,603,83,602,88,566,83"/>
+<area shape="rect" id="Node000004" href="$class_p_l_m_d_1_1_action.html" title="Base class for all the input Actions." alt="" coords="224,80,332,105"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="345,81,381,76,382,81,346,86"/>
+<area shape="rect" id="Node000006" href="$class_p_l_m_d_1_1_action_with_value.html" title="Used to create a PLMD::Action that has some scalar or vectorial output that may or may not have some ..." alt="" coords="380,104,555,129"/>
+<area shape="poly" id="edge6_Node000006_Node000004" title=" " alt="" coords="346,99,380,103,379,108,346,104"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="5,80,176,105"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="190,90,224,90,224,95,190,95"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="568,101,602,97,603,102,569,107"/>
+</map>

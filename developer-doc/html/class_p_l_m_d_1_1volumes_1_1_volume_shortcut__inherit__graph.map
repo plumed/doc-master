@@ -1,0 +1,21 @@
+<map id="PLMD::volumes::VolumeShortcut&lt; v, withGpu &gt;" name="PLMD::volumes::VolumeShortcut&lt; v, withGpu &gt;">
+<area shape="rect" id="Node000001" title="withGpu is true for the volumes that have the versions for the GPU, _ACC and _CUDA (see GpuActionChoi..." alt="" coords="595,165,829,205"/>
+<area shape="rect" id="Node000005" href="$class_p_l_m_d_1_1volumes_1_1_volume_shortcut.html" title=" " alt="" coords="1033,5,1268,45"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="747,155,796,121,852,91,943,60,1033,40,1034,45,944,65,854,96,798,126,750,159"/>
+<area shape="rect" id="Node000006" href="$class_p_l_m_d_1_1volumes_1_1_volume_shortcut.html" title=" " alt="" coords="1033,69,1268,109"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="789,159,853,141,1033,105,1034,111,854,147,790,164"/>
+<area shape="rect" id="Node000007" href="$class_p_l_m_d_1_1volumes_1_1_volume_shortcut.html" title=" " alt="" coords="1033,133,1268,173"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="843,173,1033,159,1033,165,843,178"/>
+<area shape="rect" id="Node000008" href="$class_p_l_m_d_1_1volumes_1_1_volume_shortcut.html" title=" " alt="" coords="1033,197,1268,237"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="843,193,854,193,1033,206,1033,212,853,199,843,198"/>
+<area shape="rect" id="Node000009" href="$class_p_l_m_d_1_1volumes_1_1_volume_shortcut.html" title=" " alt="" coords="1033,261,1268,301"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="790,207,854,224,1034,260,1033,265,853,229,789,212"/>
+<area shape="rect" id="Node000010" href="$class_p_l_m_d_1_1volumes_1_1_volume_shortcut.html" title=" " alt="" coords="1033,325,1268,365"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="750,212,798,245,854,275,944,306,1034,326,1033,331,943,311,852,280,796,249,747,216"/>
+<area shape="rect" id="Node000002" href="$class_p_l_m_d_1_1_action_shortcut.html" title="Action used to create a command that expands to multiple PLMD::Action commands when read in during in..." alt="" coords="383,173,545,198"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="559,183,595,183,595,188,559,188"/>
+<area shape="rect" id="Node000003" href="$class_p_l_m_d_1_1_action.html" title="Base class for all the input Actions." alt="" coords="225,173,333,198"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="347,183,382,183,382,188,347,188"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="5,173,176,198"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="190,183,225,183,225,188,190,188"/>
+</map>

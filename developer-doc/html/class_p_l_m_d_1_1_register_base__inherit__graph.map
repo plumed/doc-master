@@ -1,0 +1,19 @@
+<map id="PLMD::RegisterBase&lt; Content &gt;" name="PLMD::RegisterBase&lt; Content &gt;">
+<area shape="rect" id="Node000001" title="General register." alt="" coords="176,105,329,145"/>
+<area shape="rect" id="Node000003" href="$class_p_l_m_d_1_1_register_base.html" title=" " alt="" coords="560,5,820,45"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="306,97,353,80,457,55,559,37,560,43,458,60,354,85,308,102"/>
+<area shape="rect" id="Node000004" href="$class_p_l_m_d_1_1_register_base.html" title=" " alt="" coords="590,69,790,109"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="343,115,590,95,590,100,343,121"/>
+<area shape="rect" id="Node000006" href="$class_p_l_m_d_1_1_register_base.html" title=" " alt="" coords="590,133,790,173"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="343,139,354,140,476,148,590,151,590,157,476,154,353,145,343,144"/>
+<area shape="rect" id="Node000008" href="$class_p_l_m_d_1_1_register_base.html" title=" " alt="" coords="597,197,783,237"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="303,149,354,169,416,185,480,196,597,210,596,215,479,202,415,190,353,175,301,154"/>
+<area shape="rect" id="Node000002" href="$class_p_l_m_d_1_1_register.html" title="Base class, with type independent information." alt="" coords="5,113,127,138"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="140,123,176,123,176,128,140,128"/>
+<area shape="rect" id="Node000005" href="$class_p_l_m_d_1_1_action_register.html" title="Register holding all the allowed keywords." alt="" coords="889,77,1052,102"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="804,87,889,87,889,92,804,92"/>
+<area shape="rect" id="Node000007" href="$class_p_l_m_d_1_1_c_l_tool_register.html" title="Same as ActionRegister, but for CLTools." alt="" coords="889,141,1052,166"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="804,151,889,151,889,156,804,156"/>
+<area shape="rect" id="Node000009" href="$class_p_l_m_d_1_1_gpu_backend_register.html" title="Register of the backends of all the interfaces." alt="" coords="869,205,1072,230"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="797,215,869,215,869,220,797,220"/>
+</map>

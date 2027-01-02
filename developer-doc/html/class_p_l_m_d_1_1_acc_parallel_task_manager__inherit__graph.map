@@ -1,0 +1,7 @@
+<map id="PLMD::AccParallelTaskManager&lt; T &gt;" name="PLMD::AccParallelTaskManager&lt; T &gt;">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,152,268,177"/>
+<area shape="rect" id="Node000002" href="$class_p_l_m_d_1_1_gpu_task_manager.html" title="The base of the task managers of the GPU modules, with what is done on the CPU." alt="" coords="28,79,245,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="139,118,139,152,134,152,134,118"/>
+<area shape="rect" id="Node000003" href="$class_p_l_m_d_1_1_parallel_task_manager.html" title=" " alt="" coords="17,5,256,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="139,44,139,79,134,79,134,44"/>
+</map>

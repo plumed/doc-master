@@ -1,0 +1,11 @@
+<map id="PLMD::GpuTaskManager&lt; T &gt;" name="PLMD::GpuTaskManager&lt; T &gt;">
+<area shape="rect" id="Node000001" title="The base of the task managers of the GPU modules, with what is done on the CPU." alt="" coords="293,63,511,88"/>
+<area shape="rect" id="Node000003" href="$class_p_l_m_d_1_1_acc_parallel_task_manager.html" title=" " alt="" coords="668,5,931,31"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="504,58,710,28,711,33,505,63"/>
+<area shape="rect" id="Node000004" href="$class_p_l_m_d_1_1gridtools_1_1_k_d_e_gpu_task_manager.html" title="KDE with USEGPU: this is the part that is done on the CPU." alt="" coords="692,55,907,95"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="525,73,692,73,692,78,525,78"/>
+<area shape="rect" id="Node000005" href="$class_p_l_m_d_1_1_gpu_task_manager.html" title=" " alt="" coords="717,120,881,145"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="500,87,535,93,718,119,717,124,534,98,499,93"/>
+<area shape="rect" id="Node000002" href="$class_p_l_m_d_1_1_parallel_task_manager.html" title=" " alt="" coords="5,63,244,88"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="257,73,293,73,293,78,257,78"/>
+</map>

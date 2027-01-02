@@ -1,0 +1,3 @@
+# at I=0.1 M the screening length is about 0.97 nm: a cutoff of 7 nm (about 7 screening lengths)
+dh: DHENERGY GROUPA=1-1000 GROUPB=1001-5000 I=0.1 CUTOFF=7.0 NLISTCELLS NL_CUTOFF=7.3
+PRINT ARG=dh
